@@ -909,18 +909,19 @@
         <h2>Leave Your Number.</h2>
         <p class="lede">Three fields. Ten seconds. I will call you back myself. No assistant, no call center, and no pressure pitch.</p>
         <p class="lede" style="margin-top:12px;">You do not need to prepare a long briefing or write any copy. When we talk, just give me the basic information about your business and send your photos if you have them. I handle the words from there.</p>
-        <form class="cb" id="cbForm" action="https://formsubmit.co/chadp23@gmail.com" method="POST">
+        <form class="cb" id="cbForm" action="https://docs.google.com/forms/d/e/1FAIpQLSdEJhJ0q9ebuDiMkoEMeEXvPfKIYoY_2sV04X8zb50lu_VXyw/formResponse" method="POST">
+        <input type="hidden" name="entry.352002762" value="Website Showroom" />
           <input type="hidden" name="_subject" value="Callback request from Five Second Hook showroom" />
           <input type="hidden" name="_captcha" value="false" />
           <input type="hidden" name="_template" value="table" />
           <label>Your name
-            <input type="text" name="name" autocomplete="name" required />
+            <input type="text" name="entry.924682937" autocomplete="name" required />
           </label>
           <label>Your business
-            <input type="text" name="business" autocomplete="organization" required />
+            <input type="text" name="entry.455960284" autocomplete="organization" required />
           </label>
           <label>Best phone number
-            <input type="tel" name="phone" autocomplete="tel" required />
+            <input type="tel" name="entry.1775363810" autocomplete="tel" required />
           </label>
           <label>Which way are you leaning?
             <select name="way">
@@ -972,7 +973,7 @@
         e.preventDefault();
         var f = e.target;
         var data = new FormData(f);
-        var held = sendBackupCopy('Website Showroom', {Name:data.get('name')||'', Business:data.get('business')||'', Phone:data.get('phone')||'', 'Preferred way':data.get('way')||''});
+        var held = sendBackupCopy('Website Showroom', {Name:data.get('entry.924682937')||'', Business:data.get('entry.455960284')||'', Phone:data.get('entry.1775363810')||'', 'Preferred way':data.get('way')||''});
         fetch('https://formsubmit.co/ajax/chadp23@gmail.com', {
           method: 'POST',
           body: data,
